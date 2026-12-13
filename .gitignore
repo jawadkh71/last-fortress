@@ -1,0 +1,9 @@
+.godot/
+work/
+outputs/
+*.apk
+*.aab
+*.keystore
+*.jks
+.env
+.env.*
